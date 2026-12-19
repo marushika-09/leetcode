@@ -7,6 +7,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/marushika-09/leetcode/tree/main/0001-two-sum/) | Easy |
+| [0048-rotate-image](https://github.com/marushika-09/leetcode/tree/main/0048-rotate-image/) | Medium |
 | [0162-find-peak-element](https://github.com/marushika-09/leetcode/tree/main/0162-find-peak-element/) | Medium |
 | [0209-minimum-size-subarray-sum](https://github.com/marushika-09/leetcode/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0322-coin-change](https://github.com/marushika-09/leetcode/tree/main/0322-coin-change/) | Medium |
@@ -120,4 +121,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0141-linked-list-cycle](https://github.com/marushika-09/leetcode/tree/main/0141-linked-list-cycle/) | Easy |
+## Math
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0048-rotate-image](https://github.com/marushika-09/leetcode/tree/main/0048-rotate-image/) | Medium |
+## Matrix
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0048-rotate-image](https://github.com/marushika-09/leetcode/tree/main/0048-rotate-image/) | Medium |
 <!---LeetCode Topics End-->
