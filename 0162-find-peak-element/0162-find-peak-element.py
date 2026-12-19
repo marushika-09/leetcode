@@ -4,13 +4,7 @@ class Solution:
             return None
         if len(nums)==1:
             return 0
-        if len(nums)==2:
-            if nums[0]>nums[1]:
-                return 0
-            elif nums[1]>nums[0]:
-                return 1
-            else:
-                return None           
+           
         for i in range(len(nums)):
             if i==0:
                 if nums[0]>nums[1]:
